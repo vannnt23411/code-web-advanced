@@ -1,8 +1,0 @@
-.item:hover {
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.selected {
-    color: darkorange;
-}
