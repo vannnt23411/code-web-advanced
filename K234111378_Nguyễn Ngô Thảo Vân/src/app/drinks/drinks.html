@@ -1,0 +1,9 @@
+<div class="m-3">
+    <div 
+    class="item {{isSelected(d) ? 'selected':''}}"
+    *ngFor ='let d of drinkList'
+    (click)="onSelect(d)"
+    >
+       <div>{{d.id}} - {{d.name}}</div> 
+    </div>
+</div>
